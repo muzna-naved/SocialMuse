@@ -4,6 +4,10 @@ SocialMuse is a project I built to make social media content creation easier wit
 
 It helps users come up with content ideas, write captions, find hashtags, plan their weekly posts, and improve existing content. I built this app using Python, Streamlit, and the Groq API.
 
+# SocialMuse — AI Social Media Manager 
+
+ **[Try Live Demo](YOUR_STREAMLIT_APP_URL)**
+
 ## What can it do?
 
 - **Caption Studio:** Generate captions for different social media platforms.
