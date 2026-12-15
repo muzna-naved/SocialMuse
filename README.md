@@ -6,7 +6,7 @@ It helps users come up with content ideas, write captions, find hashtags, plan t
 
 # SocialMuse — AI Social Media Manager 
 
- **[Try Live Demo](YOUR_STREAMLIT_APP_URL)**
+ **[Try Live Demo](https://socialmuse.streamlit.app/)**
 
 ## What can it do?
 
