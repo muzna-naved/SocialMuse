@@ -126,6 +126,74 @@ st.markdown(
     .stTabs [data-baseweb="tab"] { border-radius: 10px; padding: 8px 14px; }
     footer { visibility: hidden; }
     #MainMenu { visibility: hidden; }
+    /* Responsive layout */
+.block-container {
+    width: 100%;
+    max-width: 1200px;
+    padding-left: clamp(1rem, 3vw, 2.5rem);
+    padding-right: clamp(1rem, 3vw, 2.5rem);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero {
+        padding: 1.6rem;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.9rem, 6vw, 2.6rem);
+    }
+
+    .feature-card {
+        min-height: 125px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .block-container {
+        padding-left: .85rem;
+        padding-right: .85rem;
+    }
+
+    .hero {
+        padding: 1.25rem;
+        border-radius: 16px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: .9rem;
+    }
+
+    .section-title {
+        font-size: 1.35rem;
+    }
+
+    .metric-card {
+        padding: .8rem;
+        min-height: 88px;
+    }
+
+    .feature-card {
+        padding: .85rem;
+        min-height: 115px;
+    }
+
+    div.stButton > button,
+    div.stDownloadButton > button {
+        width: 100%;
+        min-height: 2.8rem;
+    }
+
+    .result-box {
+        padding: .9rem;
+        overflow-wrap: anywhere;
+    }
+}
     </style>
     """,
     unsafe_allow_html=True,
