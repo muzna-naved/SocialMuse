@@ -1,46 +1,62 @@
-# SocialMuse — AI Social Media Manager
+# SocialMuse — AI Social Media Manager 
 
-A Streamlit app powered by the Groq API for generating social media captions, hashtags, content ideas, weekly calendars, and rewritten posts.
+SocialMuse is a project I built to make social media content creation easier with the help of AI.
 
-## Features
-- Caption Studio
-- Hashtag Lab
-- Content Ideas
-- Weekly Planner
-- Rewrite Studio
-- Download generated content as a text file
+It helps users come up with content ideas, write captions, find hashtags, plan their weekly posts, and improve existing content. I built this app using Python, Streamlit, and the Groq API.
 
-## Run locally
+## What can it do?
 
-1. Create and activate a virtual environment.
-2. Install dependencies:
+- **Caption Studio:** Generate captions for different social media platforms.
+- **Hashtag Lab:** Find relevant hashtags based on your content.
+- **Content Ideas:** Get creative ideas for posts, reels, and stories.
+- **Weekly Planner:** Create a 7-day social media content plan.
+- **Rewrite Studio:** Improve existing captions and change their tone.
+- **Download Content:** Download your generated content as a text file.
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Technologies Used
 
-3. Create `.streamlit/secrets.toml`:
+- Python
+- Streamlit
+- Groq API
+- LLM (AI language model)
 
-   ```toml
-   GROQ_API_KEY = "your_groq_api_key"
-   ```
+## Run the Project Locally
 
-4. Run:
+**1. Clone the repository**
 
-   ```bash
-   streamlit run app.py
-   ```
+```bash
+git clone YOUR_REPOSITORY_LINK
+cd YOUR_PROJECT_FOLDER
+```
 
-Never commit `.streamlit/secrets.toml` or expose your API key.
+**2. Install the required packages**
 
-## Deploy on Streamlit Community Cloud
-- Push `app.py`, `requirements.txt`, `.gitignore`, and optionally this README to GitHub.
-- Create an app at https://share.streamlit.io/
-- Select your repository and `app.py`.
-- In Advanced settings → Secrets, add:
+```bash
+pip install -r requirements.txt
+```
 
-  ```toml
-  GROQ_API_KEY = "your_groq_api_key"
-  ```
+**3. Set up your Groq API key**
 
-The app uses the Groq chat completions API with `llama-3.3-70b-versatile`. Model access and free-tier rate limits are subject to Groq's current account and model availability.
+Create a folder named `.streamlit` and a file inside it named `secrets.toml`.
+
+Add your API key:
+
+```toml
+GROQ_API_KEY = "your_groq_api_key"
+```
+
+**4. Run the application**
+
+```bash
+streamlit run app.py
+```
+
+## Important
+
+Keep your API key private. Never upload your `secrets.toml` file to GitHub.
+
+## About the Project
+
+I created SocialMuse as a way to explore AI integration with Python and build something practical. Through this project, I got hands-on experience working with APIs, Streamlit, and AI-powered content generation.
+
+Hope you enjoy exploring SocialMuse!
